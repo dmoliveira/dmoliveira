@@ -1,5 +1,5 @@
 <!-- Generated from dmoliveira.github.io/projects.yml -->
-<a href="https://dmoliveira.github.io/"><picture><source media="(max-width: 620px)" srcset="https://dmoliveira.github.io/profile-mobile.webp?v=2dfe104479"><img src="https://dmoliveira.github.io/profile.webp?v=b6206aeaa7" width="100%" alt="Diego Marinho de Oliveira — Melbourne, Australia. Open my project library."></picture></a>
+<a href="https://dmoliveira.github.io/"><picture><source media="(max-width: 620px) and (prefers-reduced-motion: no-preference)" srcset="https://dmoliveira.github.io/banners/mobile.svg?v=ee53d5d70e"><source media="(max-width: 620px)" srcset="https://dmoliveira.github.io/profile-mobile.webp?v=2dfe104479"><source media="(prefers-reduced-motion: no-preference)" srcset="https://dmoliveira.github.io/banners/desktop.svg?v=e0a4ed6531"><img src="https://dmoliveira.github.io/profile.webp?v=b6206aeaa7" width="100%" alt="Diego Marinho de Oliveira — Melbourne, Australia. Open my project library."></picture></a>
 
 **Senior Engineering Manager / Principal AI** · Search, recommendations and AI agents
 
@@ -13,21 +13,21 @@ At REA Group, I led engineering for a real estate AI assistant. At SEEK, I built
 <tr>
 <td width="50%" valign="top">
 <a href="https://dmoliveira.github.io/coding-agent-observability/"><img src="https://dmoliveira.github.io/covers/observatory.webp?v=2507b58099" alt="" width="440"><br><br><strong>AI Observatory ↗</strong></a><br>
-Trace coding agents locally, from tool calls to latency and token costs.<br><br><a href="https://dmoliveira.github.io/?collection=all&amp;tag=OpenTelemetry"><code>OpenTelemetry</code></a> <a href="https://dmoliveira.github.io/?collection=all&amp;tag=Langfuse"><code>Langfuse</code></a> · <a href="https://dmoliveira.github.io/?project=coding-agent-observability">Preview</a>
+Trace coding agents locally, from tool calls to latency and token costs.<br><br><a href="https://dmoliveira.github.io/?collection=all&amp;tag=OpenTelemetry"><code>OpenTelemetry</code></a> <a href="https://dmoliveira.github.io/?collection=all&amp;tag=Langfuse"><code>Langfuse</code></a> · <a href="https://dmoliveira.github.io/projects/coding-agent-observability/">Details</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://dmoliveira.github.io/my-cv-public/cv/human/#listing-features"><img src="https://dmoliveira.github.io/covers/vision.webp?v=93ff7d34d9" alt="" width="440"><br><br><strong>Real-time computer vision ↗</strong></a><br>
-Identify 45+ property features from photos and listing descriptions.<br><br><a href="https://dmoliveira.github.io/?collection=all&amp;tag=Vision%20LLM"><code>Vision LLM</code></a> <a href="https://dmoliveira.github.io/?collection=all&amp;tag=Case%20study"><code>Case study</code></a> · <a href="https://dmoliveira.github.io/?project=my-cv-public">Preview</a>
+Identify 45+ property features from photos and listing descriptions.<br><br><a href="https://dmoliveira.github.io/?collection=all&amp;tag=Vision%20LLM"><code>Vision LLM</code></a> <a href="https://dmoliveira.github.io/?collection=all&amp;tag=Case%20study"><code>Case study</code></a> · <a href="https://dmoliveira.github.io/projects/my-cv-public/">Details</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://dmoliveira.github.io/top-research-venues/"><img src="https://dmoliveira.github.io/covers/atlas.webp?v=b15e8c1813" alt="" width="440"><br><br><strong>VenueAtlas ↗</strong></a><br>
-Find conferences and journals in AI, computing and data science.<br><br><a href="https://dmoliveira.github.io/?collection=all&amp;tag=Research"><code>Research</code></a> <a href="https://dmoliveira.github.io/?collection=all&amp;tag=Publications"><code>Publications</code></a> · <a href="https://dmoliveira.github.io/?project=top-research-venues">Preview</a>
+Find conferences and journals in AI, computing and data science.<br><br><a href="https://dmoliveira.github.io/?collection=all&amp;tag=Research"><code>Research</code></a> <a href="https://dmoliveira.github.io/?collection=all&amp;tag=Publications"><code>Publications</code></a> · <a href="https://dmoliveira.github.io/projects/top-research-venues/">Details</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://dmoliveira.github.io/ailoop/"><img src="https://dmoliveira.github.io/covers/loop.webp?v=127d1c202a" alt="" width="440"><br><br><strong>ailoop ↗</strong></a><br>
-Run repeatable AI workflows in the terminal and resume where you left off.<br><br><a href="https://dmoliveira.github.io/?collection=all&amp;tag=Python"><code>Python</code></a> <a href="https://dmoliveira.github.io/?collection=all&amp;tag=Automation"><code>Automation</code></a> · <a href="https://dmoliveira.github.io/?project=ailoop">Preview</a>
+Run repeatable AI workflows in the terminal and resume where you left off.<br><br><a href="https://dmoliveira.github.io/?collection=all&amp;tag=Python"><code>Python</code></a> <a href="https://dmoliveira.github.io/?collection=all&amp;tag=Automation"><code>Automation</code></a> · <a href="https://dmoliveira.github.io/projects/ailoop/">Details</a>
 </td>
 </tr>
 </table>
