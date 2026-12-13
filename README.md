@@ -5,7 +5,7 @@
 
 At REA Group, I led engineering for a real estate AI assistant. At SEEK, I built personalised job search and co-authored research on recommendation systems.
 
-**[Explore all 33 projects →](https://dmoliveira.github.io/?collection=all)** &nbsp; · &nbsp; [CV](https://dmoliveira.github.io/my-cv-public/cv/human/) &nbsp; · &nbsp; [Research & talks](https://dmoliveira.github.io/my-cv-public/cv/human/#recognition) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dmztheone/)
+**[Browse in 3D →](https://dmoliveira.github.io/?view=3d)** &nbsp; · &nbsp; [All 33 projects](https://dmoliveira.github.io/?collection=all) &nbsp; · &nbsp; [CV](https://dmoliveira.github.io/my-cv-public/cv/human/) &nbsp; · &nbsp; [Research & talks](https://dmoliveira.github.io/my-cv-public/cv/human/#recognition) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dmztheone/)
 
 ## Selected work
 
@@ -38,7 +38,7 @@ Run repeatable AI workflows in the terminal and resume where you left off.<br><b
 <summary><strong>Professional work (21)</strong></summary>
 
 **[AI & agents](https://dmoliveira.github.io/?collection=professional&category=agents)**<br>
-[AI Observatory](https://dmoliveira.github.io/coding-agent-observability/) · [ailoop](https://dmoliveira.github.io/ailoop/) · [AGENTS.md Playbook](https://dmoliveira.github.io/agents.md/) · [Local LLM Server](https://github.com/dmoliveira/llm-server) (GitHub) · [OpenCode Toolkit](https://dmoliveira.github.io/my_opencode/) · [ADK Travel Agent](https://dmoliveira.github.io/adk-travel-agent/) · [AI Engineer Arena](https://dmoliveira.github.io/ai-engineer-arena/)
+[AI Observatory](https://dmoliveira.github.io/coding-agent-observability/) · [ailoop](https://dmoliveira.github.io/ailoop/) · [AGENTS.md Playbook](https://dmoliveira.github.io/agents.md/) · [Local LLM Server](https://dmoliveira.github.io/llm-server/) · [OpenCode Toolkit](https://dmoliveira.github.io/my_opencode/) · [ADK Travel Agent](https://dmoliveira.github.io/adk-travel-agent/) · [AI Engineer Arena](https://dmoliveira.github.io/ai-engineer-arena/)
 
 **[Computer vision](https://dmoliveira.github.io/?collection=professional&category=computer-vision)**<br>
 [Real-time computer vision](https://dmoliveira.github.io/my-cv-public/cv/human/#listing-features)
