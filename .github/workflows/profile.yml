@@ -1,0 +1,41 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: '43 18 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile.yml']
+
+permissions:
+  contents: write
+
+concurrency: profile-readme
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      GIT_TERMINAL_PROMPT: '0'
+      GIT_EDITOR: 'true'
+    steps:
+      - uses: actions/checkout@v7
+      - name: Download and validate the published profile
+        run: |
+          curl --fail --silent --show-error --retry 2 --max-time 30 \
+            https://dmoliveira.github.io/profile.md -o "$RUNNER_TEMP/profile.md"
+          grep -Fxq '<!-- Generated from dmoliveira.github.io/projects.yml -->' "$RUNNER_TEMP/profile.md"
+          grep -Fxq '</details>' "$RUNNER_TEMP/profile.md"
+          cp "$RUNNER_TEMP/profile.md" README.md
+      - name: Update the README when the library changes
+        run: |
+          git --no-pager add -- README.md
+          if git --no-pager diff --cached --quiet -- README.md; then
+            exit 0
+          fi
+          git --no-pager -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'Refresh project library' -- README.md
+          git --no-pager push origin HEAD:main
