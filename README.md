@@ -1,9 +1,9 @@
 <!-- Generated from dmoliveira.github.io/projects.yml -->
 <a href="https://dmoliveira.github.io/"><picture><source media="(max-width: 620px) and (prefers-reduced-motion: no-preference)" srcset="https://dmoliveira.github.io/banners/mobile.svg?v=ee53d5d70e"><source media="(max-width: 620px)" srcset="https://dmoliveira.github.io/profile-mobile.webp?v=2dfe104479"><source media="(prefers-reduced-motion: no-preference)" srcset="https://dmoliveira.github.io/banners/desktop.svg?v=e0a4ed6531"><img src="https://dmoliveira.github.io/profile.webp?v=b6206aeaa7" width="100%" alt="Diego Marinho de Oliveira — Melbourne, Australia. Open my project library."></picture></a>
 
-**Senior Engineering Manager / Principal AI** · Search, recommendations and AI agents
+**Engineering leadership & applied AI** · 10+ years in machine learning
 
-At REA Group, I led engineering for a real estate AI assistant. At SEEK, I built personalised job search and co-authored research on recommendation systems.
+I set technical direction, mentor engineers and lead teams that take AI systems from research to production. My work spans personalised search, recommender systems, computer vision and AI agents.
 
 **[Browse in 3D →](https://dmoliveira.github.io/?view=3d)** &nbsp; · &nbsp; [All 33 projects](https://dmoliveira.github.io/?collection=all) &nbsp; · &nbsp; [CV](https://dmoliveira.github.io/my-cv-public/cv/human/) &nbsp; · &nbsp; [Research & talks](https://dmoliveira.github.io/my-cv-public/cv/human/#recognition) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dmztheone/)
 
