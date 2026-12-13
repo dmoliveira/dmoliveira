@@ -1,38 +1,38 @@
 <!-- Generated from dmoliveira.github.io/projects.yml -->
-# Diego Marinho de Oliveira
+<a href="https://dmoliveira.github.io/"><picture><source media="(max-width: 620px)" srcset="https://dmoliveira.github.io/profile-mobile.webp?v=2dfe104479"><img src="https://dmoliveira.github.io/profile.webp?v=b6206aeaa7" width="100%" alt="Diego Marinho de Oliveira — Melbourne, Australia. Open my project library."></picture></a>
 
-**Senior Engineering Manager / Principal AI** · Melbourne, Australia
+**Senior Engineering Manager / Principal AI** · Search, recommendations and AI agents
 
-I build AI agents, search and recommendation systems. My work spans production ML at REA Group and SEEK, open-source tools and applied research.
+At REA Group, I led engineering for a real estate AI assistant. At SEEK, I built personalised job search and co-authored research on recommendation systems.
 
-**[Project library ↗](https://dmoliveira.github.io/)** &nbsp; · &nbsp; [CV](https://dmoliveira.github.io/my-cv-public/cv/human/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dmztheone/)
+**[Explore all 33 projects →](https://dmoliveira.github.io/?collection=all)** &nbsp; · &nbsp; [CV](https://dmoliveira.github.io/my-cv-public/cv/human/) &nbsp; · &nbsp; [Research & talks](https://dmoliveira.github.io/my-cv-public/cv/human/#recognition) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dmztheone/)
 
 ## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://dmoliveira.github.io/coding-agent-observability/"><img src="https://dmoliveira.github.io/covers/observatory.webp" alt="" width="420"><br><br><strong>AI Observatory ↗</strong></a><br>
-Trace coding agents locally and inspect tool calls, latency and token costs.<br><br><code>OpenTelemetry</code> <code>Langfuse</code>
+<a href="https://dmoliveira.github.io/coding-agent-observability/"><img src="https://dmoliveira.github.io/covers/observatory.webp?v=2507b58099" alt="" width="440"><br><br><strong>AI Observatory ↗</strong></a><br>
+Trace coding agents locally, from tool calls to latency and token costs.<br><br><a href="https://dmoliveira.github.io/?collection=all&amp;tag=OpenTelemetry"><code>OpenTelemetry</code></a> <a href="https://dmoliveira.github.io/?collection=all&amp;tag=Langfuse"><code>Langfuse</code></a> · <a href="https://dmoliveira.github.io/?project=coding-agent-observability">Preview</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://dmoliveira.github.io/my-cv-public/cv/human/#listing-features"><img src="https://dmoliveira.github.io/covers/vision.webp" alt="" width="420"><br><br><strong>Real-time computer vision ↗</strong></a><br>
-How a vision model identifies 45+ property features from photos and listing text.<br><br><code>Vision LLM</code> <code>Case study</code>
+<a href="https://dmoliveira.github.io/my-cv-public/cv/human/#listing-features"><img src="https://dmoliveira.github.io/covers/vision.webp?v=93ff7d34d9" alt="" width="440"><br><br><strong>Real-time computer vision ↗</strong></a><br>
+Identify 45+ property features from photos and listing descriptions.<br><br><a href="https://dmoliveira.github.io/?collection=all&amp;tag=Vision%20LLM"><code>Vision LLM</code></a> <a href="https://dmoliveira.github.io/?collection=all&amp;tag=Case%20study"><code>Case study</code></a> · <a href="https://dmoliveira.github.io/?project=my-cv-public">Preview</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://dmoliveira.github.io/top-research-venues/"><img src="https://dmoliveira.github.io/covers/atlas.webp" alt="" width="420"><br><br><strong>VenueAtlas ↗</strong></a><br>
-Find conferences and journals in computer science, AI and data science.<br><br><code>Research</code> <code>Publications</code>
+<a href="https://dmoliveira.github.io/top-research-venues/"><img src="https://dmoliveira.github.io/covers/atlas.webp?v=b15e8c1813" alt="" width="440"><br><br><strong>VenueAtlas ↗</strong></a><br>
+Find conferences and journals in AI, computing and data science.<br><br><a href="https://dmoliveira.github.io/?collection=all&amp;tag=Research"><code>Research</code></a> <a href="https://dmoliveira.github.io/?collection=all&amp;tag=Publications"><code>Publications</code></a> · <a href="https://dmoliveira.github.io/?project=top-research-venues">Preview</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://dmoliveira.github.io/ailoop/"><img src="https://dmoliveira.github.io/covers/loop.webp" alt="" width="420"><br><br><strong>ailoop ↗</strong></a><br>
-Run repeatable AI workflows in the terminal with pause, resume and saved state.<br><br><code>Python</code> <code>Automation</code>
+<a href="https://dmoliveira.github.io/ailoop/"><img src="https://dmoliveira.github.io/covers/loop.webp?v=127d1c202a" alt="" width="440"><br><br><strong>ailoop ↗</strong></a><br>
+Run repeatable AI workflows in the terminal and resume where you left off.<br><br><a href="https://dmoliveira.github.io/?collection=all&amp;tag=Python"><code>Python</code></a> <a href="https://dmoliveira.github.io/?collection=all&amp;tag=Automation"><code>Automation</code></a> · <a href="https://dmoliveira.github.io/?project=ailoop">Preview</a>
 </td>
 </tr>
 </table>
 
-**[Search all 33 projects →](https://dmoliveira.github.io/?collection=all)** &nbsp; · &nbsp; [Computer vision](https://dmoliveira.github.io/?category=computer-vision) &nbsp; · &nbsp; [Research & guides](https://dmoliveira.github.io/?category=research)
+**[Professional work](https://dmoliveira.github.io/)** &nbsp; · &nbsp; [Computer vision](https://dmoliveira.github.io/?category=computer-vision) &nbsp; · &nbsp; [Research & guides](https://dmoliveira.github.io/?category=research) &nbsp; · &nbsp; [Experiments](https://dmoliveira.github.io/?collection=experiments)
 
 <details>
 <summary><strong>Professional work (21)</strong></summary>
