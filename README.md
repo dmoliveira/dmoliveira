@@ -3,7 +3,7 @@
 
 **Engineering leadership & applied AI** · 10+ years in machine learning
 
-I set technical direction, mentor engineers and lead teams that take AI systems from research to production. My work spans personalised search, recommender systems, computer vision and AI agents.
+I set technical direction, mentor engineers and lead teams that take AI systems from research to production. My work spans AI agents, generative AI, computer vision, personalised search and recommender systems.
 
 **[Browse in 3D →](https://dmoliveira.github.io/?view=3d)** &nbsp; · &nbsp; [All 33 projects](https://dmoliveira.github.io/?collection=all) &nbsp; · &nbsp; [CV](https://dmoliveira.github.io/my-cv-public/cv/human/) &nbsp; · &nbsp; [Research & talks](https://dmoliveira.github.io/my-cv-public/cv/human/#recognition) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dmztheone/)
 
