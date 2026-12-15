@@ -5,7 +5,7 @@
 
 I set technical direction, mentor engineers and lead teams that take AI systems from research to production. My work spans AI agents, generative AI, computer vision, personalised search and recommender systems.
 
-**[Browse in 3D →](https://dmoliveira.github.io/?view=3d)** &nbsp; · &nbsp; [All 35 projects](https://dmoliveira.github.io/?collection=all) &nbsp; · &nbsp; [CV](https://dmoliveira.github.io/my-cv-public/cv/human/) &nbsp; · &nbsp; [Research & talks](https://dmoliveira.github.io/my-cv-public/cv/human/#recognition) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dmztheone/)
+**[Browse in 3D →](https://dmoliveira.github.io/?view=3d)** &nbsp; · &nbsp; [All 38 projects](https://dmoliveira.github.io/?collection=all) &nbsp; · &nbsp; [CV](https://dmoliveira.github.io/my-cv-public/cv/human/) &nbsp; · &nbsp; [Research & talks](https://dmoliveira.github.io/my-cv-public/cv/human/#recognition) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dmztheone/)
 
 ## Selected work
 
@@ -52,7 +52,7 @@ Run repeatable AI workflows in the terminal and resume where you left off.<br><b
 </details>
 
 <details>
-<summary><strong>Experiments (14)</strong> · Games, learning and personal projects</summary>
+<summary><strong>Experiments (17)</strong> · Games, learning and personal projects</summary>
 
 [Open the experiments gallery →](https://dmoliveira.github.io/?collection=experiments)
 
@@ -66,6 +66,6 @@ Run repeatable AI workflows in the terminal and resume where you left off.<br><b
 [Everyday Strong](https://dmoliveira.github.io/everyday-strong/)
 
 **[Other](https://dmoliveira.github.io/?collection=experiments&category=other)**<br>
-[scikit learn in rust](https://dmoliveira.github.io/scikit-learn-in-rust/) · [tabrivet rust tabular deep learning](https://dmoliveira.github.io/tabrivet-rust-tabular-deep-learning/)
+[CircuitBench](https://dmoliveira.github.io/CircuitBench/) · [riftbound](https://dmoliveira.github.io/riftbound/) · [scikit learn in rust](https://dmoliveira.github.io/scikit-learn-in-rust/) · [spectralab 3d oscilloscope](https://dmoliveira.github.io/spectralab-3d-oscilloscope/) · [tabrivet rust tabular deep learning](https://dmoliveira.github.io/tabrivet-rust-tabular-deep-learning/)
 
 </details>
