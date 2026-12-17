@@ -5,7 +5,7 @@
 
 I set technical direction, mentor engineers and lead teams that take AI systems from research to production. My work spans AI agents, generative AI, computer vision, personalised search and recommender systems.
 
-**[Browse in 3D →](https://dmoliveira.github.io/?view=3d)** &nbsp; · &nbsp; [All 38 projects](https://dmoliveira.github.io/?collection=all) &nbsp; · &nbsp; [CV](https://dmoliveira.github.io/my-cv-public/cv/human/) &nbsp; · &nbsp; [Research & talks](https://dmoliveira.github.io/my-cv-public/cv/human/#recognition) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dmztheone/)
+**[Browse in 3D →](https://dmoliveira.github.io/?view=3d)** &nbsp; · &nbsp; [All 44 projects](https://dmoliveira.github.io/?collection=all) &nbsp; · &nbsp; [CV](https://dmoliveira.github.io/my-cv-public/cv/human/) &nbsp; · &nbsp; [Research & talks](https://dmoliveira.github.io/my-cv-public/cv/human/#recognition) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dmztheone/)
 
 ## Selected work
 
@@ -55,7 +55,7 @@ Run repeatable AI workflows in the terminal and resume where you left off.<br><b
 </details>
 
 <details>
-<summary><strong>Experiments (20)</strong> · Games, learning and personal projects</summary>
+<summary><strong>Experiments (26)</strong> · Games, learning and personal projects</summary>
 
 [Open the experiments gallery →](https://dmoliveira.github.io/?collection=experiments)
 
@@ -67,5 +67,8 @@ Run repeatable AI workflows in the terminal and resume where you left off.<br><b
 
 **[Personal](https://dmoliveira.github.io/?collection=experiments&category=personal)**<br>
 [Everyday Strong](https://dmoliveira.github.io/everyday-strong/) · [Homebrew Tap](https://dmoliveira.github.io/homebrew-tap/)
+
+**[Other](https://dmoliveira.github.io/?collection=experiments&category=other)**<br>
+[RIFTBURN](https://dmoliveira.github.io/RIFTBURN/) · [bench atlas](https://dmoliveira.github.io/bench-atlas/) · [evalfjord](https://dmoliveira.github.io/evalfjord/) · [gravity quay](https://dmoliveira.github.io/gravity-quay/) · [kip and the lost light](https://dmoliveira.github.io/kip-and-the-lost-light/) · [loftbloom voxel sandbox](https://dmoliveira.github.io/loftbloom-voxel-sandbox/)
 
 </details>
